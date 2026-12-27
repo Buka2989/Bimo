@@ -1,0 +1,17 @@
+{
+  "_id": "U001",
+  "name": "Aigerim",
+  "email": "aigerim.sadyk@example.org",
+  "preferences": {
+    "language": "kk",
+    "autoplay": true
+  },
+  "recentlyWatched": [
+    {
+      "watchId": "W001",
+      "titleId": "M001",
+      "titleName": "The Last Tram",
+      "positionSec": 1840
+    }
+  ]
+}

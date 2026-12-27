@@ -1,0 +1,10 @@
+{
+  "_id": "W001",
+  "userId": "U001",
+  "titleId": "M001",
+  "titleName": "The Last Tram",
+  "positionSec": 1840,
+  "updatedAt": {
+    "$date": "2026-12-20T14:30:00.000Z"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "_id": "M001",
+  "name": "The Last Tram",
+  "year": 2024,
+  "durationSec": 6240,
+  "genres": [
+    "Drama",
+    "Mystery"
+  ],
+  "ratingSum": 13,
+  "ratingCount": 2
+}
